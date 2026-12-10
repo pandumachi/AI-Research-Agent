@@ -1,0 +1,29 @@
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated research output
+research_output.txt
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

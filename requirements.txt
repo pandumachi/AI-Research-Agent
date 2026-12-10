@@ -1,0 +1,10 @@
+wikipedia
+langchain
+langchain-classic
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-anthropic
+python-dotenv
+pydantic
+ddgs
